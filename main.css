@@ -1,0 +1,46 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container form {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 50%;
+    gap: 8px;   
+}
+
+.container h1, .container h2 {
+    width: 50%;
+    text-align: left;
+}
+
+.container button {
+    background-color: rgb(0, 192, 0);
+    border: none;
+    padding: 8px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease-in-out;
+    font-weight: bold;
+}
+
+.container button:hover {
+    background-color: rgba(1, 146, 1, 0.776);
+}
+
+.container form input {
+    margin-top: 6px;
+    padding: 6px;
+    border-radius: 8px;
+}
